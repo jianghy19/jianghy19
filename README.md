@@ -1,8 +1,8 @@
-### Hanyu (Cliff) Jiang
+### Cliff Jiang
 
-MD candidate (Eight-Year Program), Chinese Academy of Medical Sciences & Peking Union Medical College (PUMC) · Peking Union Medical College Hospital, Beijing.
+Published as **Hanyu Jiang** · MD candidate, Peking Union Medical College (Eight-Year Program; Pre-Med, School of Life Sciences, Tsinghua University) · Department of Ophthalmology, Peking Union Medical College Hospital, Beijing.
 
-My work sits at the intersection of **computational biomedicine, clinical medicine, and empirical epistemology**—building rigorous falsification tests, symmetric null controls, and reproducible open-data benchmarks to stress-test biological, clinical, and AI-generated conclusions against raw primary data.
+Research focus: computational biology, clinical medicine, and AI for science.
 
 [X (@CliffHJiang)](https://x.com/CliffHJiang) · [ORCID](https://orcid.org/0009-0002-1832-3804) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Jiang%2C+Hanyu%22) · `jianghy19@gmail.com`
 
